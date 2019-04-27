@@ -14,7 +14,7 @@
 </p>
 
 <p>
-<strong>Step 3:</strong> Uncomment the below code in App/Console folder and change the time in dailyAt function in which command will execute.
+<strong>Step 3:</strong> Uncomment the below code in App/Console/Kernel.php file and change the time in dailyAt function in which command will execute.
 </p>
 
 <p> <code>$schedule->command('email:send')->timezone('Asia/Kolkata')->dailyAt('18:09')</code> </p>
