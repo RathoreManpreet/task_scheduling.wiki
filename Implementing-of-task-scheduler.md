@@ -7,7 +7,7 @@
 <p><code>MAIL_ENCRYPTION=null</code></p>
 
 <p>
-<strong>Step 2:</strong> Now we have checked your command is running or not so typed this command in your cli
+<strong>Step 2:</strong> Now we have to checked the email command is running or not so typed this command in cli
 </p>
 <p> 
 <code>php artisan email:send</code> 
