@@ -20,7 +20,7 @@
 <p> <code>$schedule->command('email:send')->timezone('Asia/Kolkata')->dailyAt('18:09')</code> </p>
 
 <p> <strong>Step 4:</strong> Now open the crontab</p>
-<p> <code>crontab -e</code> </p>
+<p> <code>crontab -e (for linux and Mac )</code> </p>
 
 <p> <strong>Step 5:</strong> Put this command in crontab and <strong>change the path to your project</strong></p>
 <p> <code>* * * * * cd /path-to-your-project && php artisan schedule:run >> /dev/null 2>&1</code> </p>
