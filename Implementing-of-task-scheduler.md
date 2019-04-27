@@ -1,4 +1,4 @@
-<p><strong>Step 1:</strong> We have to add the mail username and mail password of mail trap in .env file and if do not have mailtrap id here is a link: (<a href="https://mailtrap.io">https://mailtrap.io</a>)</p>
+<p><strong>Step 1:</strong> We have to add the mail username and mail password of mail trap in .env file and if do not have mailtrap id here is a link: (<a href="https://mailtrap.io" target="_blank">https://mailtrap.io</a>)</p>
 <p><code>MAIL_DRIVER=smtp</code></p>
 <p><code>MAIL_HOST=smtp.mailtrap.io</code></p>
 <p><code>MAIL_PORT=2525</code></p>
